@@ -1,0 +1,8 @@
+=== summary ===
+games 80  W-L-D 77-3-0  win rate 96.3%  (429 ms/game)
+  vs brawler  19-1-0
+  vs holder   20-0-0
+  vs random   20-0-0
+  vs hunter   18-2-0
+damage dealt/taken per game 429/266   refused orders per game 20.2   tick errors 0 in 0/80 games   matches aborted 0
+replays verified 80/80
